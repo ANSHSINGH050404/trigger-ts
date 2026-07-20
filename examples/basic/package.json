@@ -1,0 +1,14 @@
+{
+  "name": "@stepwise/example-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run worker.ts",
+    "trigger": "bun run trigger.ts"
+  },
+  "dependencies": {
+    "@stepwise/sdk": "workspace:*",
+    "@stepwise/worker": "workspace:*"
+  }
+}

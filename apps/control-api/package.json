@@ -1,0 +1,24 @@
+{
+  "name": "@stepwise/control-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.4",
+    "@stepwise/db": "workspace:*",
+    "@stepwise/protocol": "workspace:*",
+    "drizzle-orm": "^0.44.2",
+    "hono": "^4.8.3",
+    "nanoid": "^5.1.5",
+    "postgres": "^3.4.7"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.8.3"
+  }
+}

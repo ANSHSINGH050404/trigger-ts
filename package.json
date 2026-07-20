@@ -1,0 +1,23 @@
+{
+  "name": "stepwise",
+  "private": true,
+  "workshops": false,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "dev:api": "bun run --filter @stepwise/control-api dev",
+    "dev:dashboard": "bun run --filter @stepwise/dashboard dev",
+    "dev:worker:example": "bun run --filter @stepwise/example-worker dev",
+    "db:generate": "bun run --filter @stepwise/db generate",
+    "db:migrate": "bun run --filter @stepwise/db migrate",
+    "db:push": "bun run --filter @stepwise/db push",
+    "build": "bun run --filter @stepwise/protocol build && bun run --filter @stepwise/sdk build && bun run --filter @stepwise/worker build",
+    "typecheck": "bun run --filter '*' typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

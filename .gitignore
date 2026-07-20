@@ -10,3 +10,6 @@ coverage
 .drizzle
 *.db
 .wrangler
+
+*.tsbuildinfo
+
